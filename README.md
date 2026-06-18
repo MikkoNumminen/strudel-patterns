@@ -13,8 +13,8 @@ This project demonstrates modular software architecture and domain-specific code
 ```
 patterns/
   tracks/          Complete compositions — paste into Strudel and hit play
-  components/     Reusable building blocks (drums, bass, synths, fx)
-  experiments/    Ideas in progress, sketches, happy accidents
+  components/     Reusable building blocks (drums, bass, synths, fx, structures)
+  experiments/    Space for sketches and happy accidents (currently empty)
 
 presets/          Curated synth and effect chain configurations
 sessions/         Production notes — what changed between iterations and why
