@@ -66,7 +66,7 @@ Every track in the repo is a single expression like this — composable, no buil
 | `spacepotatis-storymusic1.js` | Ambient sci-fi storyteller | ~60 | "The Great Potato Awakening" intro narration underscore for [Spacepotatis](https://github.com/MikkoNumminen/Spacepotatis) — 32 s VO bed |
 | `spacepotatis-storymusic2.js` | Ambient sci-fi storyteller | ~60 | Tubernovae Cluster warp-transition narration underscore for [Spacepotatis](https://github.com/MikkoNumminen/Spacepotatis) — 80 s C-major journey arc with warp swell + "Punch it!" stinger climax |
 | `spacepotatis-shop.js` | Sci-fi ambient + space jazz | 80 | Shop / market music for [Spacepotatis](https://github.com/MikkoNumminen/Spacepotatis) — D dorian modal jazz on a self-repeating bass ostinato, sus/9/#11 voicings, alien-station ambient texture |
-| `mikkonumminen-dev-lander.js` | Progressive deep-space ambient | ~80 | Landing-page bed for [mikkonumminen-dev.vercel.app](https://mikkonumminen-dev.vercel.app) — F lydian drone with structural masks, "So What" quartal Rhodes stabs, no beat |
+| `mikkonumminen-dev-lander.js` | Progressive deep-space ambient | ~80 | Landing-page bed for [mikkonumminen.dev](https://mikkonumminen.dev) — F lydian drone with structural masks, "So What" quartal Rhodes stabs, no beat |
 
 Rendered MP3s of selected tracks live in [`renders/`](renders/) (WAV sources are git-ignored to keep the repo lean).
 
